@@ -1,0 +1,517 @@
+/* ===== Палитра ===== */
+.root {
+    -primary: #3f51c7;
+    -primary-hover: #3443a8;
+    -primary-soft: #eceffd;
+    -danger: #d63a3a;
+    -danger-soft: #fdeeee;
+    -text: #1d2433;
+    -text-muted: #6a7385;
+    -border: #dfe3ec;
+    -bg: #f3f5f9;
+    -surface: #ffffff;
+
+    -fx-font-size: 13px;
+    -fx-background-color: -bg;
+    -fx-text-fill: -text;
+    -fx-accent: -primary;
+    -fx-focus-color: -primary;
+    -fx-faint-focus-color: #3f51c722;
+    -fx-selection-bar: -primary-soft;
+    -fx-selection-bar-non-focused: #f0f2f8;
+    -fx-selection-bar-text: -text;
+}
+
+.label {
+    -fx-text-fill: -text;
+}
+
+.muted {
+    -fx-text-fill: -text-muted;
+}
+
+.hint {
+    -fx-text-fill: -text-muted;
+    -fx-font-size: 12px;
+}
+
+.field-label {
+    -fx-text-fill: -text-muted;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+/* ===== Карточки ===== */
+.card {
+    -fx-background-color: -surface;
+    -fx-background-radius: 12;
+    -fx-border-color: -border;
+    -fx-border-radius: 12;
+    -fx-padding: 20;
+    -fx-effect: dropshadow(gaussian, rgba(25, 35, 70, 0.06), 14, 0, 0, 3);
+}
+
+/* ===== Логотип ===== */
+.logo {
+    -fx-background-color: -primary;
+    -fx-background-radius: 10;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 16px;
+    -fx-min-width: 42;
+    -fx-min-height: 42;
+    -fx-alignment: center;
+}
+
+.logo-small {
+    -fx-font-size: 12px;
+    -fx-min-width: 30;
+    -fx-min-height: 30;
+    -fx-background-radius: 8;
+}
+
+/* ===== Экран входа ===== */
+.login-root {
+    -fx-background-color: linear-gradient(to bottom right, #eef1fb, #f6f7fb 60%, #eaf3f7);
+}
+
+.login-card {
+    -fx-padding: 28;
+}
+
+.app-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.server-pane > .title {
+    -fx-background-color: transparent;
+    -fx-padding: 2 0 2 0;
+}
+
+.server-pane > .title > .text {
+    -fx-fill: -text-muted;
+}
+
+.server-pane > .content {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-padding: 6 0 0 0;
+}
+
+.demo-box {
+    -fx-border-color: -border transparent transparent transparent;
+    -fx-padding: 12 0 0 0;
+}
+
+.demo-account {
+    -fx-text-fill: -text-muted;
+    -fx-font-size: 12px;
+}
+
+/* ===== Сообщения ===== */
+.error-label {
+    -fx-background-color: -danger-soft;
+    -fx-text-fill: #a12828;
+    -fx-background-radius: 8;
+    -fx-padding: 8 10;
+}
+
+.info-label {
+    -fx-background-color: #fff6e0;
+    -fx-text-fill: #7a5a00;
+    -fx-background-radius: 8;
+    -fx-padding: 8 10;
+}
+
+/* ===== Поля ввода ===== */
+.text-field, .password-field {
+    -fx-background-color: -surface;
+    -fx-background-radius: 8;
+    -fx-border-color: -border;
+    -fx-border-radius: 8;
+    -fx-padding: 8 10;
+    -fx-prompt-text-fill: #a3aabb;
+}
+
+.text-field:focused, .password-field:focused {
+    -fx-border-color: -primary;
+    -fx-border-width: 1.5;
+}
+
+.text-field:disabled {
+    -fx-opacity: 1;
+    -fx-background-color: #f4f5f8;
+    -fx-text-fill: -text-muted;
+}
+
+.text-field.invalid, .password-field.invalid {
+    -fx-border-color: -danger;
+    -fx-border-width: 1.5;
+}
+
+.search-field {
+    -fx-pref-width: 300;
+}
+
+/* ===== Кнопки ===== */
+.button {
+    -fx-background-color: -surface;
+    -fx-background-radius: 8;
+    -fx-border-color: -border;
+    -fx-border-radius: 8;
+    -fx-text-fill: -text;
+    -fx-padding: 7 14;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #f5f6fa;
+}
+
+.button:pressed {
+    -fx-background-color: #eceef4;
+}
+
+.button:focused {
+    -fx-border-color: -primary;
+}
+
+.button:disabled {
+    -fx-opacity: 0.45;
+}
+
+.button.primary, .dialog-pane .button:default {
+    -fx-background-color: -primary;
+    -fx-border-color: -primary;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.button.primary:hover, .dialog-pane .button:default:hover {
+    -fx-background-color: -primary-hover;
+    -fx-border-color: -primary-hover;
+}
+
+.button.large {
+    -fx-padding: 10 14;
+    -fx-font-size: 14px;
+}
+
+.button.ghost {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-text-fill: -text-muted;
+}
+
+.button.ghost:hover {
+    -fx-background-color: #e9ecf3;
+    -fx-text-fill: -text;
+}
+
+.button.danger-outline {
+    -fx-text-fill: -danger;
+}
+
+.button.danger-outline:hover {
+    -fx-background-color: -danger-soft;
+    -fx-border-color: #f3c4c4;
+}
+
+.dialog-pane .button.danger, .button.danger {
+    -fx-background-color: -danger;
+    -fx-border-color: -danger;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.hyperlink {
+    -fx-border-color: transparent;
+}
+
+/* ===== Шапка ===== */
+.app-header {
+    -fx-background-color: -surface;
+    -fx-border-color: transparent transparent -border transparent;
+    -fx-padding: 10 20;
+}
+
+.header-title {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+
+.header-user {
+    -fx-font-weight: bold;
+}
+
+/* ===== Метки-«чипы» ===== */
+.chip {
+    -fx-background-color: -primary-soft;
+    -fx-text-fill: -primary;
+    -fx-background-radius: 999;
+    -fx-padding: 2 9;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+.chip-super-admin {
+    -fx-background-color: #f3e8ff;
+    -fx-text-fill: #7a3cc2;
+}
+
+.chip-admin {
+    -fx-background-color: #e6f0ff;
+    -fx-text-fill: #2457b8;
+}
+
+.chip-teacher {
+    -fx-background-color: #e3f6ec;
+    -fx-text-fill: #1d7a4a;
+}
+
+.chip-readonly {
+    -fx-background-color: #fff3d6;
+    -fx-text-fill: #8a6200;
+}
+
+.chip-me {
+    -fx-background-color: #eef0f4;
+    -fx-text-fill: -text-muted;
+}
+
+/* ===== Вкладки ===== */
+.main-tabs > .tab-header-area {
+    -fx-padding: 0 0 10 0;
+}
+
+.main-tabs > .tab-header-area > .tab-header-background {
+    -fx-background-color: transparent;
+}
+
+.main-tabs > .tab-header-area > .headers-region > .tab {
+    -fx-background-color: transparent;
+    -fx-background-radius: 8;
+    -fx-padding: 6 14;
+    -fx-cursor: hand;
+}
+
+.main-tabs > .tab-header-area > .headers-region > .tab:hover {
+    -fx-background-color: #e8ebf3;
+}
+
+.main-tabs > .tab-header-area > .headers-region > .tab:selected {
+    -fx-background-color: -surface;
+    -fx-border-color: -border;
+    -fx-border-radius: 8;
+}
+
+.main-tabs > .tab-header-area > .headers-region > .tab .tab-label {
+    -fx-text-fill: -text-muted;
+    -fx-font-weight: bold;
+}
+
+.main-tabs > .tab-header-area > .headers-region > .tab:selected .tab-label {
+    -fx-text-fill: -text;
+}
+
+.main-tabs > .tab-header-area > .headers-region > .tab:selected .focus-indicator {
+    -fx-border-color: transparent;
+}
+
+.main-tabs > .tab-content-area {
+    -fx-background-color: transparent;
+}
+
+/* ===== Разделы ===== */
+.toolbar {
+    -fx-padding: 0 0 12 0;
+}
+
+.content-split {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+    -fx-box-border: transparent;
+}
+
+.content-split > .split-pane-divider {
+    -fx-background-color: transparent;
+    -fx-padding: 0 6;
+}
+
+.status-bar .label {
+    -fx-font-size: 12px;
+}
+
+.small-progress {
+    -fx-pref-width: 18;
+    -fx-pref-height: 18;
+    -fx-max-width: 18;
+    -fx-max-height: 18;
+}
+
+/* ===== Таблицы ===== */
+.data-table {
+    -fx-background-color: -surface;
+    -fx-background-radius: 12;
+    -fx-border-color: -border;
+    -fx-border-radius: 12;
+    -fx-padding: 4;
+    -fx-table-cell-border-color: transparent;
+}
+
+.data-table:focused {
+    -fx-background-insets: 0;
+    -fx-border-color: -border;
+}
+
+.data-table .column-header-background {
+    -fx-background-color: transparent;
+    -fx-background-radius: 12 12 0 0;
+}
+
+.data-table .column-header-background .filler {
+    -fx-background-color: transparent;
+}
+
+.data-table .column-header {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent transparent -border transparent;
+    -fx-padding: 8 6;
+}
+
+.data-table .column-header .label {
+    -fx-text-fill: -text-muted;
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+    -fx-alignment: center-left;
+}
+
+.data-table .table-row-cell {
+    -fx-cell-size: 38px;
+    -fx-background-color: -surface;
+    -fx-border-color: transparent transparent #f0f2f6 transparent;
+}
+
+.data-table .table-row-cell:hover {
+    -fx-background-color: #f7f8fc;
+}
+
+.data-table .table-row-cell:selected {
+    -fx-background-color: -primary-soft;
+}
+
+.data-table .table-row-cell:empty {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+.data-table .table-cell {
+    -fx-text-fill: -text;
+    -fx-padding: 0 8;
+    -fx-alignment: center-left;
+}
+
+.data-table .table-row-cell:selected .table-cell {
+    -fx-text-fill: -text;
+}
+
+.data-table .col-id {
+    -fx-text-fill: -text-muted;
+}
+
+.data-table .corner {
+    -fx-background-color: transparent;
+}
+
+/* ===== Карточка студента ===== */
+.detail-card {
+    -fx-padding: 24;
+}
+
+.avatar {
+    -fx-background-color: -primary-soft;
+    -fx-background-radius: 999;
+    -fx-text-fill: -primary;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-min-width: 54;
+    -fx-min-height: 54;
+    -fx-max-width: 54;
+    -fx-max-height: 54;
+    -fx-alignment: center;
+}
+
+.detail-name {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.detail-value {
+    -fx-font-size: 14px;
+}
+
+.detail-value.empty-value {
+    -fx-text-fill: #a3aabb;
+    -fx-font-style: italic;
+}
+
+.empty-title {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -text;
+}
+
+/* ===== Диалоги ===== */
+.dialog-pane {
+    -fx-background-color: -surface;
+}
+
+.dialog-pane > .header-panel {
+    -fx-background-color: -surface;
+    -fx-border-color: transparent transparent -border transparent;
+}
+
+.dialog-pane > .header-panel .label {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+
+.dialog-pane > .content {
+    -fx-padding: 18 20;
+}
+
+.dialog-pane > .button-bar > .container {
+    -fx-padding: 4 20 16 20;
+}
+
+.dialog-header {
+    -fx-padding: 18 20 14 20;
+}
+
+.dialog-title {
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+}
+
+.form-dialog > .content {
+    -fx-padding: 18 20 8 20;
+}
+
+.check-box .box {
+    -fx-background-radius: 4;
+    -fx-border-radius: 4;
+}
+
+.check-box:selected .box {
+    -fx-background-color: -primary;
+    -fx-border-color: -primary;
+}
+
+.check-box:selected .mark {
+    -fx-background-color: white;
+}
+
+.check-box:disabled {
+    -fx-opacity: 0.55;
+}

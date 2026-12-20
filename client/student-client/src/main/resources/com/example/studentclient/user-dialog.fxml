@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.DialogPane?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.VBox?>
+
+<DialogPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.studentclient.ui.UserDialogController"
+            styleClass="form-dialog" prefWidth="440">
+    <header>
+        <VBox styleClass="dialog-header" spacing="4">
+            <Label fx:id="titleLabel" styleClass="dialog-title"/>
+            <Label fx:id="subtitleLabel" styleClass="muted" wrapText="true"/>
+        </VBox>
+    </header>
+    <content>
+        <VBox spacing="14">
+            <VBox spacing="6">
+                <Label text="Email *" styleClass="field-label"/>
+                <TextField fx:id="emailField" promptText="user@example.com"/>
+            </VBox>
+
+            <VBox fx:id="passwordBox" spacing="6">
+                <Label text="Пароль *" styleClass="field-label"/>
+                <PasswordField fx:id="passwordField" promptText="Не менее 4 символов"/>
+            </VBox>
+
+            <VBox spacing="8">
+                <Label text="Роли *" styleClass="field-label"/>
+                <CheckBox fx:id="superAdminCheck" text="Супер-админ — управление пользователями"/>
+                <CheckBox fx:id="adminCheck" text="Администратор — полный доступ к студентам"/>
+                <CheckBox fx:id="teacherCheck" text="Преподаватель — просмотр студентов"/>
+            </VBox>
+
+            <Label fx:id="hintLabel" styleClass="hint" wrapText="true" managed="false" visible="false"/>
+            <Label fx:id="errorLabel" styleClass="error-label" wrapText="true" managed="false" visible="false"/>
+        </VBox>
+    </content>
+</DialogPane>

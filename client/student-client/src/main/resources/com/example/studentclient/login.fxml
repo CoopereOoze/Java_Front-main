@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.TitledPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<StackPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="com.example.studentclient.ui.LoginController"
+           styleClass="login-root">
+    <padding>
+        <Insets top="24" right="24" bottom="24" left="24"/>
+    </padding>
+
+    <VBox styleClass="card,login-card" spacing="16" maxWidth="380" maxHeight="-Infinity">
+        <HBox spacing="12" alignment="CENTER_LEFT">
+            <Label text="СТ" styleClass="logo"/>
+            <VBox spacing="2">
+                <Label text="Учёт студентов" styleClass="app-title"/>
+                <Label text="Войдите, чтобы продолжить" styleClass="muted"/>
+            </VBox>
+        </HBox>
+
+        <Label fx:id="messageLabel" styleClass="info-label" wrapText="true" managed="false" visible="false"/>
+
+        <VBox spacing="6">
+            <Label text="Email" styleClass="field-label"/>
+            <TextField fx:id="emailField" promptText="name@example.com"/>
+        </VBox>
+
+        <VBox spacing="6">
+            <Label text="Пароль" styleClass="field-label"/>
+            <PasswordField fx:id="passwordField" promptText="Введите пароль"/>
+        </VBox>
+
+        <TitledPane fx:id="serverPane" text="Настройки подключения" expanded="false" animated="false" styleClass="server-pane">
+            <VBox spacing="6">
+                <Label text="Адрес подключения" styleClass="hint"/>
+                <TextField fx:id="serverField" promptText="http://localhost:8080"/>
+            </VBox>
+        </TitledPane>
+
+        <Label fx:id="errorLabel" styleClass="error-label" wrapText="true" managed="false" visible="false"/>
+
+        <Button fx:id="loginButton" text="Войти" defaultButton="true" maxWidth="Infinity"
+                styleClass="primary,large" onAction="#onLogin"/>
+    </VBox>
+</StackPane>
